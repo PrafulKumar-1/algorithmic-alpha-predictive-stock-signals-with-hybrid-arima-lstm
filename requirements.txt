@@ -1,0 +1,7 @@
+pandas
+numpy
+statsmodels
+sklearn
+tensorflow
+yfinance
+datetime
